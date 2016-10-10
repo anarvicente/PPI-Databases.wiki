@@ -19,6 +19,10 @@ Notação Entidade Relacionamento
 
 Notação UML (Caso esteja fazendo a disciplina de análise)
 
+###Validação do Modelo Conceitual
+[Grupo01]: Brendon
+[Grupo02]: Edson
+
 ###Decisões de Projeto
 
 ###Descrição dos Dados
