@@ -6,7 +6,21 @@ Ana Rúbia & Jennifer
 Este documento contém a especificação do projeto do banco de dados e motivação da escolha realizada. 
 
 # **Mini-mundo**
-Descrever o mini-mundo. Não deve ser maior do que 30 linhas 
+   É desejado um sistema que faça a integração das quatro bases mais usadas de interação proteína-proteína, são elas: Mint, HRPD, IntAct e Biogrid.
+  
+   Do HPRD deseja-se saber: o identificador do próprio  HPRD, da base de dados do  entrezgene, do  OMIM e do swissprot - que usa o uniprotkb - e o nome principal dos genes.
+
+   Do BioGrid deseja-se saber: o identificador do próprio BioGrid, da base de dados do  entrezgene e a correspondência desse identificador na base de dados uniprotkb; a espécie da qual foi retirada o gene (taxonomia), a fonte de dados, o tipo de interação aplicada aos genes, o método de detecção da interação, os identificadores das interações, o primeiro autor a publicar algo relacionado àquela interação e o identificador da publicação.
+
+Do MINT deseja-se saber: o identificador na base de dados uniprotkb, o tipo de interação aplicada aos genes,o identificador da interação, o método de detecção da interação, a espécie da qual foi retirada o gene (taxonomia) e o departamento que fez a curácia dos dados nesse banco.
+
+Da base de dados do IntAct, deseja-se saber: o identificador do próprio IntAct, e a correspondência desse identificador na base de dados uniprotkb, a fonte de dados, o método de detecção da interação, os valores confidenciais de mi-score dessa base, o  primeiro autor a publicar algo relacionado àquela interação e o identificador da publicação.
+
+Das tabelas é desejável que o usuário possa fazer o download  completo e que ele também possa escolher os atributos que desejar, além de poder apenas consultar por um dado identificador no próprio sistema, sem necessidade de download.
+
+Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar a tabela, qual área de estudo ele pertence, qual região ele reside. Da região deseja-se saber: país e o estado.
+
+ 
 
 # **Rascunhos Básicos da Interface (Mockups)**
 neste ponto a codificação não e necessária, somente as ideias de telas devem ser criadas, o princípio aqui é pensar na criação da interface para identificar possíveis informações a serem armazenadas ou descartadas 
