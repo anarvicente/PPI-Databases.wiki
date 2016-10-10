@@ -19,7 +19,7 @@ Notação Entidade Relacionamento
 
 Notação UML (Caso esteja fazendo a disciplina de análise)
 
-###Validação do Modelo Conceitual
+##Validação do Modelo Conceitual
 [Grupo01]: Brendon
 [Grupo02]: Edson
 
