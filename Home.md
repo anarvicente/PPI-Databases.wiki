@@ -7,3 +7,6 @@ Trabalho desenvolvido na disciplina de BD
 3. [Mini-mundo](https://github.com/annavicente/trab01/wiki/Parte-1#mini-mundo)
 4. [Rascunhos Básicos da Interface (Mockups)](https://github.com/annavicente/trab01/wiki/Parte-1#rascunhos-b%C3%A1sicos-da-interface-mockups)
 5. [Modelo Conceitual](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-conceitual)
+5.1 [Validação do Modelo Conceitual](https://github.com/annavicente/trab01/wiki/Parte-1#valida%C3%A7%C3%A3o-do-modelo-conceitual)
+5.2 [Decisões de Projeto](https://github.com/annavicente/trab01/wiki/Parte-1#decis%C3%B5es-de-projeto)
+5.3 [Descrição dos Dados](https://github.com/annavicente/trab01/wiki/Parte-1#descri%C3%A7%C3%A3o-dos-dados)
