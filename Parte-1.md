@@ -15,9 +15,9 @@ Sugestão: https://balsamiq.com/products/mockups/
 
 # **Modelo Conceitual**
 
-Notação Entidade Relacionamento
+    Notação Entidade Relacionamento
 
-Notação UML (Caso esteja fazendo a disciplina de análise)
+    Notação UML (Caso esteja fazendo a disciplina de análise)
 
 ###Validação do Modelo Conceitual
     [Grupo01]: Brendon
