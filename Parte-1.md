@@ -37,7 +37,7 @@ Sugestão: https://balsamiq.com/products/mockups/
     [objeto]: [descrição do objeto]
 
     EXEMPLO:
-    CLIENTE: Tabela que armazena as informações relativas ao cliente<br>
-    CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa.<br>
+    CLIENTE: Tabela que armazena as informações relativas ao cliente
+    CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa.
 
 
