@@ -25,5 +25,19 @@ Sugestão: https://balsamiq.com/products/mockups/
 
 ###Decisões de Projeto
 
+    [atributo]: [descrição da decisão]
+
+    EXEMPLO:
+    a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa 
+    pode possuir para cada departamento mais de uma localização... 
+    b) justifique!
+
 ###Descrição dos Dados
+
+    [objeto]: [descrição do objeto]
+
+    EXEMPLO:
+    CLIENTE: Tabela que armazena as informações relativas ao cliente<br>
+    CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa.<br>
+
 
