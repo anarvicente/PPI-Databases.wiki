@@ -30,7 +30,7 @@ Sugestão: https://balsamiq.com/products/mockups/
 # **Modelo Conceitual**
 
     Notação Entidade Relacionamento
-
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/foto%20(1).jpg)
 
     Notação UML (Caso esteja fazendo a disciplina de análise)
 
