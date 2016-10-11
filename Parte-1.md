@@ -39,7 +39,7 @@ Sugestão: https://balsamiq.com/products/mockups/
 
 ###Decisões de Projeto
 
-    a) Optamos por todos os campos serem simples, pois não havia necessidade de haver outros tipos.
+    a) Optamos por todos os campos serem simples, pois não havia a necessidade de existirem outros tipos.
 
 ###Descrição dos Dados
 
