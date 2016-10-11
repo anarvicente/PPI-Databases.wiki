@@ -48,6 +48,13 @@ Sugestão: https://balsamiq.com/products/mockups/
 
 ###Descrição dos Dados
 
+    RESEARCHER: Tabela que contém os dados do pesquisador.
+        name: campo que armazena o nome do pesquisador.
+        purpose: campo que contém o motivo pelo qual o pesquisador deseja os dados.
+        country: campo que armazena o país de onde o pesquisador está acessando a base.
+        state: campo que armazena o estado de onde o pesquisador está acessando a base.
+        institution: instituição na qual pertence o pesquisador.
+    
 
     MASTER: Tabela que contém os atributos em comum entre todas as entidades.
         uniprotkb_A: código identificador do gene na base de dados do uniprotkb para o interactor A.
