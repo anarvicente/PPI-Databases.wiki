@@ -41,7 +41,7 @@ Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar
 # **Modelo Conceitual**
 
     Notação Entidade Relacionamento
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/foto%20(1).jpg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelo%20conceitual/foto%20(1).jpg)
 
     Notação UML (Caso esteja fazendo a disciplina de análise)
 
