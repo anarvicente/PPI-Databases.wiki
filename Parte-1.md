@@ -23,9 +23,20 @@ Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar
  
 
 # **Rascunhos Básicos da Interface (Mockups)**
-neste ponto a codificação não e necessária, somente as ideias de telas devem ser criadas, o princípio aqui é pensar na criação da interface para identificar possíveis informações a serem armazenadas ou descartadas 
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/home.png)
 
-Sugestão: https://balsamiq.com/products/mockups/
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/search.png)
+
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/custom%20table.png)
+
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/database%20features.png)
+
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/register.png)
+
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/download.png)
+
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/about%20database.png)
+
 
 # **Modelo Conceitual**
 
