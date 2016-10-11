@@ -48,10 +48,54 @@ Sugestão: https://balsamiq.com/products/mockups/
 
 ###Descrição dos Dados
 
-    [objeto]: [descrição do objeto]
 
-    EXEMPLO:
-    CLIENTE: Tabela que armazena as informações relativas ao cliente
-    CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa.
+    MASTER: Tabela que contém os atributos em comum entre todas as entidades.
+        uniprotkb_A: código identificador do gene na base de dados do uniprotkb para o interactor A.
+        uniprotkb_B: código identificador do gene na base de dados do uniprotkb para o interactor B.
+        gene_symbol_A: nome do gene do interactor A.
+        gene_symbol_B: nome do gene do interactor B.
+
+    HPRD: Tabela que contém as informações da base de dados do HPRD.
+        hprd_id_A: código identificador do gene na base de dados do HPRD para o interactor A.
+        hprd_id_B: código identificador do gene na base de dados do HPRD para o interactor B.
+        nucleotide_accession: código identificador do transcrito presente na interação.
+        entrezgene_id: código identificador do gene na base de dados do Entrez Gene.
+        swissprot_id: código identificador do gene na base de dados do swissprot que utiliza o mesmo código do uniprotkb.
+        main_name: nome principal dos genes.
+    
+    BIOGRID: Tabela que contém as informações da base de dados do BioGrid.
+        biogrid_id_A: código identificador do gene na base de dados do BioGrid para o interactor A.
+        biogrid_id_B: código identificador do gene na base de dados do BioGrid para o interactor B.
+        entrezgene_A: código identificador do gene na base de dados do Entrez Gene para o interactor A.
+        entrezgene_B: código identificador do gene na base de dados do Entrez Gene para o interactor B.
+        interaction_detection_method: campo que armazena o nome do método de detecção da interação.
+        publication_1st_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
+        publication_identifiers: código no pubmed da publicação citada acima.
+        interaction_type: campo que armazena o nome do tipo da interação realizada.
+        taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
+        taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
+        source_database: fonte de onde os dados foram retirados.
+
+    INTACT: Tabela que contém as informações da base de dados do IntAct.
+        intact_id_A: código identificador do gene na base de dados do IntAct para o interactor A.
+        intact_id_B: código identificador do gene na base de dados do IntAct para o interactor B.
+        taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
+        taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
+        publication_1st_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
+        publication_identifiers: código no pubmed da publicação citada acima.
+        source_database: fonte de onde os dados foram retirados.
+        interaction_detection_method: campo que armazena o nome do método de detecção da interação.
+        confidence_values: valores exclusivos da base relacionadas ao mi-score.
+
+    MINT: Tabela que contém as informações da base de dados do MINT.
+        mint_id_A: código identificador do gene na base de dados do MINT para o interactor A (idenficador não oficial - gerado pelos desenvolvedores )
+        mint_id_B: código identificador do gene na base de dados do MINT para o interactor B (idenficador não oficial - gerado pelos desenvolvedores )
+        taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
+        taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
+        interaction_type: campo que armazena o nome do tipo da interação realizada.
+        interaction_detection_method: campo que armazena o nome do método de detecção da interação.  
+        interaction_identifier: código identificador do tipo de interação.
+        curation_deph: campo que armazena o nome do campo responsável pela curácia dos dados.      
+  
 
 
