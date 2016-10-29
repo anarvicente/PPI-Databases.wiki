@@ -51,7 +51,8 @@ Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar
 
 ###Decisões de Projeto
 
-    a) Optamos por todos os campos serem simples, pois não havia a necessidade de existirem outros tipos.
+    a) Usamos o esquema de herança suportada pelo postgres.
+    b) Optamos por todos os campos serem simples, pois não havia a necessidade de existirem outros tipos.
 
 ###Descrição dos Dados
 
