@@ -110,7 +110,9 @@ Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.  
         interaction_identifier: código identificador do tipo de interação.
         curation_deph: campo que armazena o nome do campo responsável pela curácia dos dados.      
- ### **Modelo Lógico**
+
+
+# **Modelo Lógico**
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/modelo_log_final.jpg)
 
 
