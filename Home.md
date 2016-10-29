@@ -10,4 +10,4 @@ Trabalho desenvolvido na disciplina de BD
 5.1 [Validação do Modelo Conceitual](https://github.com/annavicente/trab01/wiki/Parte-1#valida%C3%A7%C3%A3o-do-modelo-conceitual)<br>
 5.2 [Decisões de Projeto](https://github.com/annavicente/trab01/wiki/Parte-1#decis%C3%B5es-de-projeto)<br>
 5.3 [Descrição dos Dados](https://github.com/annavicente/trab01/wiki/Parte-1#descri%C3%A7%C3%A3o-dos-dados)<br>
-6. Modelo Lógico
+6. [Modelo Lógico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-lógico)<br>
