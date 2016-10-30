@@ -107,10 +107,10 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Modelo Físico**
 
-     CREATE TABLE CONTACT (
-     contactid INTEGER PRIMARY KEY,
-     typeid INTEGER,
-     description VARCHAR(200))
+    CREATE TABLE CONTACT (
+    contactid INTEGER PRIMARY KEY,
+    typeid INTEGER,
+    description VARCHAR(200))
 
     CREATE TABLE RESEARCHER_CONTACT (
     id_researcher INTEGER,
