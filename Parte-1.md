@@ -25,7 +25,7 @@ Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar
 # **Rascunhos Básicos da Interface (Mockups)**
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/home.png)
 
-As demais telas podem ser visualizadas [aqui](www.github.com/annavicente/trab01/blob/desenvolvimento/Imagens/mockup/img).
+As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/trab01/tree/desenvolvimento/Imagens/mockup/img).
 
 # **Modelo Conceitual**
 
