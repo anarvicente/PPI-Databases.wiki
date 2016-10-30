@@ -112,99 +112,89 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
      typeid INTEGER,
      description VARCHAR(200))
 
-     CREATE TABLE RESEARCHER_CONTACT (
-     id_researcher INTEGER,
-contactid INTEGER,
-FOREIGN KEY(contactid) REFERENCES CONTACT (contactid)
-)
+    CREATE TABLE RESEARCHER_CONTACT (
+    id_researcher INTEGER,
+    contactid INTEGER,
+    FOREIGN KEY(contactid) REFERENCES CONTACT (contactid))
 
-CREATE TABLE TYPE (
-typeid INTEGER PRIMARY KEY,
-description VARCHAR(200)
-)
+    CREATE TABLE TYPE (
+    typeid INTEGER PRIMARY KEY,
+    description VARCHAR(200))
 
-CREATE TABLE RESEACHER (
-id_researcher INTEGER PRIMARY KEY,
-name VARCHAR(200),
-purpose VARCHAR(350),
-country VARCHAR(100),
-institution VARCHAR(200),
-state VARCHAR(100),
-e-mail VARCHAR(200)
-)
+    CREATE TABLE RESEACHER (
+    id_researcher INTEGER PRIMARY KEY,
+    name VARCHAR(200),
+    purpose VARCHAR(350),
+    country VARCHAR(100),
+    institution VARCHAR(200),
+    state VARCHAR(100),
+    e-mail VARCHAR(200))
 
-CREATE TABLE INTACT (
-intactid_A INTEGER PRIMARY KEY,
-intactid_B INTEGER,
-interaction_detection_method VARCHAR(30),
-publication_first_author VARCHAR(30),
-publication_year INTEGER,
-publication_identifier INTEGER,
-taxid_interactor_A INTEGER,
-taxid_interactor_B INTEGER,
-interaction_identifier VARCHAR(30),
-confidence_value INTEGER,
-uniprotkbid_A VARCHAR(10)
-)
+    CREATE TABLE INTACT (
+    intactid_A INTEGER PRIMARY KEY,
+    intactid_B INTEGER,
+    interaction_detection_method VARCHAR(30),
+    publication_first_author VARCHAR(30),
+    publication_year INTEGER,
+    publication_identifier INTEGER,
+    taxid_interactor_A INTEGER,
+    taxid_interactor_B INTEGER,
+    interaction_identifier VARCHAR(30),
+    confidence_value INTEGER,
+    uniprotkbid_A VARCHAR(10))
 
-CREATE TABLE SEARCH (
-id_researcher INTEGER,
-uniprotkbid_A VARCHAR(10),
-FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher)
-)
+    CREATE TABLE SEARCH (
+    id_researcher INTEGER,
+    uniprotkbid_A VARCHAR(10),
+    FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher))
 
-CREATE TABLE MASTER (
-gene_symbol_A VARCHAR(30),
-gene_symbol_B VARCHAR(30),
-uniprotkbid_A VARCHAR(50) PRIMARY KEY,
-uniprotkbid_B VARCHAR(50)
-)
+    CREATE TABLE MASTER (
+    gene_symbol_A VARCHAR(30),
+    gene_symbol_B VARCHAR(30),
+    uniprotkbid_A VARCHAR(50) PRIMARY KEY,
+    uniprotkbid_B VARCHAR(50))
 
-CREATE TABLE MINT (
-mintid_A VARCHAR(10) PRIMARY KEY,
-mintid_B VARCHAR(10),
-interaction_detection_method VARCHAR(10),
-publication_first_author VARCHAR(30),
-publication_year INTEGER,
-taxid_interactor_A INTEGER,
-taxid_interactor_B INTEGER,
-intact_miscore INTEGER,
-uniprotkbid_A VARCHAR(10),
-FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
-)
+    CREATE TABLE MINT (
+    mintid_A VARCHAR(10) PRIMARY KEY,
+    mintid_B VARCHAR(10),
+    interaction_detection_method VARCHAR(10),
+    publication_first_author VARCHAR(30),
+    publication_year INTEGER,
+    taxid_interactor_A INTEGER,
+    taxid_interactor_B INTEGER,
+    intact_miscore INTEGER,
+    uniprotkbid_A VARCHAR(10),
+    FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A))
 
-CREATE TABLE BIOGRID (
-biogridid_A INTEGER PRIMARY KEY,
-biogridid_B VARCHAR(10),
-entrezgeneid_A INTEGER,
-entrezgeneid_B INTEGER,
-interaction_detection_method VARCHAR(30),
-publication_first_author VARCHAR(30),
-publication_year INTEGER,
-publication_identifier INTEGER,
-taxid_interactor_A INTEGER,
-taxid_interactor_B INTEGER,
-uniprotkbid_A VARCHAR(10),
-interaction_identifier INTEGER,
-FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
-)
+    CREATE TABLE BIOGRID (
+    biogridid_A INTEGER PRIMARY KEY,
+    biogridid_B VARCHAR(10),
+    entrezgeneid_A INTEGER,
+    entrezgeneid_B INTEGER,
+    interaction_detection_method VARCHAR(30),
+    publication_first_author VARCHAR(30),
+    publication_year INTEGER,
+    publication_identifier INTEGER,
+    taxid_interactor_A INTEGER,
+    taxid_interactor_B INTEGER,
+    uniprotkbid_A VARCHAR(10),
+    interaction_identifier INTEGER,
+    FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A))
 
-CREATE TABLE HPRD (
-hprdid_A INTEGER PRIMARY KEY,
-hprdid_B INTEGER,
-entrezgeneid INTEGER,
-nucleotide_acession VARCHAR(30),
-omimid INTEGER,
-swissprotid VARCHAR(30),
-main_name VARCHAR(100),
-protein_accession VARCHAR(10),
-uniprotkbid_A VARCHAR(10),
-FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
-)
+    CREATE TABLE HPRD (
+    hprdid_A INTEGER PRIMARY KEY,
+    hprdid_B INTEGER,
+    entrezgeneid INTEGER,
+    nucleotide_acession VARCHAR(30),
+    omimid INTEGER,
+    swissprotid VARCHAR(30),
+    main_name VARCHAR(100),
+    protein_accession VARCHAR(10),
+    uniprotkbid_A VARCHAR(10),
+    FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A))
 
-ALTER TABLE CONTACT ADD FOREIGN KEY(typeid) REFERENCES TYPE (typeid)
-ALTER TABLE RESEARCHER_CONTACT ADD FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher)
-ALTER TABLE INTACT ADD FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
-ALTER TABLE SEARCH ADD FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
-`
+    ALTER TABLE CONTACT ADD FOREIGN KEY(typeid) REFERENCES TYPE (typeid)
+    ALTER TABLE RESEARCHER_CONTACT ADD FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher)
+    ALTER TABLE INTACT ADD FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
+    ALTER TABLE SEARCH ADD FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
 
