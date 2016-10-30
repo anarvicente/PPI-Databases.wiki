@@ -107,17 +107,13 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Modelo Físico**
 
-    `-- Geração de Modelo físico
--- Sql ANSI 2003 - brModelo.
+    `CREATE TABLE CONTACT (
+     contactid INTEGER PRIMARY KEY,
+     typeid INTEGER,
+     description VARCHAR(200))
 
-CREATE TABLE CONTACT (
-contactid INTEGER PRIMARY KEY,
-typeid INTEGER,
-description VARCHAR(200)
-)
-
-CREATE TABLE RESEARCHER_CONTACT (
-id_researcher INTEGER,
+     CREATE TABLE RESEARCHER_CONTACT (
+     id_researcher INTEGER,
 contactid INTEGER,
 FOREIGN KEY(contactid) REFERENCES CONTACT (contactid)
 )
