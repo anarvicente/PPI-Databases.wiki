@@ -107,7 +107,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Modelo Físico**
 
-    `CREATE TABLE CONTACT (
+     CREATE TABLE CONTACT (
      contactid INTEGER PRIMARY KEY,
      typeid INTEGER,
      description VARCHAR(200))
