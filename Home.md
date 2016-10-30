@@ -11,4 +11,4 @@ Trabalho desenvolvido na disciplina de BD
 5.2 [Decisões de Projeto](https://github.com/annavicente/trab01/wiki/Parte-1#decis%C3%B5es-de-projeto)<br>
 5.3 [Descrição dos Dados](https://github.com/annavicente/trab01/wiki/Parte-1#descri%C3%A7%C3%A3o-dos-dados)<br>
 6. [Modelo Lógico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-lógico)<br>
-7. [Modelo Lógico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-físico)<br>
+7. [Modelo Físico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-físico)<br>
