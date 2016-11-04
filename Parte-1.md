@@ -124,7 +124,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
     CREATE TABLE RESEACHER (
     id_researcher INTEGER PRIMARY KEY,
     name VARCHAR(200),
-    purpose VARCHAR(350),
+    purpose VARCHAR(200),
     country VARCHAR(100),
     institution VARCHAR(200),
     state VARCHAR(100),
