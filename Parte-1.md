@@ -55,11 +55,11 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
         id_reasearcher: campo que armazena o identificador do pesquisador.
     
     CONTACT: Tabela que contém os dados de contato do pesquisador.
-        typeid: campo que armazena o identificador do tipo de contato.
-        descrição: campo que armazena o nome do tipo de contato.
+        contactid: campo que armazena o identificador do contato.
+        descrição: campo que armazena a informação do contato.
 
     TYPE: Tabela que contém o mapeamento dos tipos de contato.
-        id: campo que armazena o identificador do contato.
+        typeid: campo que armazena o identificador do tipo de contato.
         descrição: campo que armazena o nome do tipo de contato.
 
     MASTER: Tabela que contém os atributos em comum entre todas as entidades.
