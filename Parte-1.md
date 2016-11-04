@@ -51,7 +51,16 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
         country: campo que armazena o país de onde o pesquisador está acessando a base.
         state: campo que armazena o estado de onde o pesquisador está acessando a base.
         institution: instituição na qual pertence o pesquisador.
+        email: campo que armazena o endereço eletrônico do pesquisador.
+        id_reasearcher: campo que armazena o identificador do pesquisador.
     
+    CONTACT: Tabela que contém os dados de contato do pesquisador.
+        typeid: campo que armazena o identificador do tipo de contato.
+        descrição: campo que armazena o nome do tipo de contato.
+
+    TYPE: Tabela que contém o mapeamento dos tipos de contato.
+        id: campo que armazena o identificador do contato.
+        descrição: campo que armazena o nome do tipo de contato.
 
     MASTER: Tabela que contém os atributos em comum entre todas as entidades.
         uniprotkb_A: código identificador do gene na base de dados do uniprotkb para o interactor A.
