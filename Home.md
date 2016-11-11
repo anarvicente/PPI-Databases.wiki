@@ -13,7 +13,7 @@ Trabalho desenvolvido na disciplina de BD
 6. [Modelo Lógico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-lógico)<br>
 7. [Modelo Físico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-f%C3%ADsico)<br>
 8. [Insert aplicado nas tabelas do banco de dados](https://github.com/annavicente/trab01/wiki/Parte-1#insert-aplicado-nas-tabelas-do-banco-de-dados) <br>
-8.1 Detalhamento das informações <br>
-8.2 Inclusão do script para criação de tabelas e inserção dos dados <br>
-9. Tabelas e principais consultas <br>
-9.1 Consultas das tabelas com todos os dados inseridos (todas) <br>
+8.1 [Detalhamento das informações](https://github.com/annavicente/trab01/wiki/Parte-1#detalhamento-das-informa%C3%A7%C3%B5es) <br>
+8.2 [Inclusão do script para criação de tabelas e inserção dos dados](https://github.com/annavicente/trab01/wiki/Parte-1#inclus%C3%A3o-do-script-para-cria%C3%A7%C3%A3o-de-tabela-e-inser%C3%A7%C3%A3o-dos-dados) <br>
+9. [Tabelas e principais consultas](https://github.com/annavicente/trab01/wiki/Parte-1#tabelas-e-principais-consultas) <br>
+9.1 [Consultas das tabelas com todos os dados inseridos (todas)](https://github.com/annavicente/trab01/wiki/Parte-1#consultas-das-tabelas-com-todos-os-dados-inseridos-todas) <br>
