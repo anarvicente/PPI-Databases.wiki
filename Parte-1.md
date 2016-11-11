@@ -207,3 +207,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
     ALTER TABLE INTACT ADD FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
     ALTER TABLE SEARCH ADD FOREIGN KEY(uniprotkbid_A) REFERENCES MASTER (uniprotkbid_A)
 
+
+# **Insert aplicado nas tabelas do banco de dados**
+### Detalhamento das informações
+    <JENNIFER>
