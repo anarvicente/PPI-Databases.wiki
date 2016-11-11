@@ -1,6 +1,6 @@
 Trabalho desenvolvido na disciplina de BD
 
-[Teste](https://github.com/annavicente/trab01/wiki/Parte-1#consultas-das-tabelas-com-todos-os-dados-inseridos-todas)
+
 # **Sumário:**
 1. [Componentes](https://github.com/annavicente/trab01/wiki/Parte-1#componentes)
 2. [Introdução e Motivação](https://github.com/annavicente/trab01/wiki/Parte-1#introdu%C3%A7%C3%A3o-e-motiva%C3%A7%C3%A3o)
