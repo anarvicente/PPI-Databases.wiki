@@ -12,3 +12,8 @@ Trabalho desenvolvido na disciplina de BD
 5.3 [Descrição dos Dados](https://github.com/annavicente/trab01/wiki/Parte-1#descri%C3%A7%C3%A3o-dos-dados)<br>
 6. [Modelo Lógico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-lógico)<br>
 7. [Modelo Físico](https://github.com/annavicente/trab01/wiki/Parte-1#modelo-f%C3%ADsico)<br>
+8. Insert aplicado nas tabelas do banco de dados
+8.1 Detalhamento das informações
+8.2 Inclusão do script para criação de tabelas e inserção dos dados
+9. Tabelas e principais consultas
+9.1 Consultas das tabelas com todos os dados inseridos (todas)
