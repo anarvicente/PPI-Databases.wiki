@@ -213,7 +213,8 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
     <JENNIFER>
 
 ### Inclusão do script para criação de tabela e inserção dos dados
-    O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/script.sql)
+
+O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/script.sql).
 
 
 
