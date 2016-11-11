@@ -211,3 +211,10 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 # **Insert aplicado nas tabelas do banco de dados**
 ### Detalhamento das informações
     <JENNIFER>
+
+### Inclusão do script para criação de tabela e inserção dos dados
+
+# **Tabelas e principais consultas**
+### Consultas das tabelas com todos os dados inseridos (todas)
+
+
