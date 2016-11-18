@@ -112,7 +112,6 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 
 # **Modelo Lógico**
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/modelo_log_final.jpg)
 
 # **Modelo Físico**
 
