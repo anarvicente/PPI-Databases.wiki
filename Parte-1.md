@@ -211,4 +211,13 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (todas)
 
-![BIOGRID](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-BIOGRID.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-BIOGRID.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-HPRD.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-INTACT.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-MINT.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-MASTER.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-CONTACT.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-RESEARCHER.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-RESEARCHER_CONTACT.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-SEARCH.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-TYPE.png)
