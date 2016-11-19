@@ -114,76 +114,75 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Modelo Físico**
 
-   CREATE TABLE CONTACT (
-   contactid SERIAL PRIMARY KEY,
-   typeid INTEGER,
-   description VARCHAR(200));
+    CREATE TABLE CONTACT (
+    contactid SERIAL PRIMARY KEY,
+    typeid INTEGER,
+    description VARCHAR(200));
 
-   CREATE TABLE RESEARCHER_CONTACT (
-   id_researcher INTEGER,
-   contactid INTEGER,
-   FOREIGN KEY(contactid) REFERENCES CONTACT (contactid));
+    CREATE TABLE RESEARCHER_CONTACT (
+    id_researcher INTEGER,
+    contactid INTEGER,
+    FOREIGN KEY(contactid) REFERENCES CONTACT (contactid));
 
-   CREATE TABLE TYPE (
-   typeid SERIAL PRIMARY KEY,
-   description VARCHAR(200));
+    CREATE TABLE TYPE (
+    typeid SERIAL PRIMARY KEY,
+    description VARCHAR(200));
 
-   CREATE TABLE RESEARCHER (
-   id_researcher SERIAL PRIMARY KEY,
-   name VARCHAR(200),
-   purpose VARCHAR(200),
-   country VARCHAR(100),
-   institution VARCHAR(200),
-   state VARCHAR(100),
-   email VARCHAR(200));
+    CREATE TABLE RESEARCHER (
+    id_researcher SERIAL PRIMARY KEY,
+    name VARCHAR(200),
+    purpose VARCHAR(200),
+    country VARCHAR(100),
+    institution VARCHAR(200),
+    state VARCHAR(100),
+    email VARCHAR(200));
 
-   CREATE TABLE INTACT (
-   intactid_A SERIAL PRIMARY KEY,
-   interaction_detection_method VARCHAR(30),
-   publication_first_author VARCHAR(30),
-   publication_year INTEGER,
-   publication_identifier INTEGER,
-   taxid_interactor_A INTEGER,
-   taxid_interactor_B INTEGER,
-   interaction_identifier VARCHAR(30),
-   confidence_value FLOAT
-   )INHERITS (MASTER);
+    CREATE TABLE INTACT (
+    intactid_A SERIAL PRIMARY KEY,
+    interaction_detection_method VARCHAR(30),
+    publication_first_author VARCHAR(30),
+    publication_year INTEGER,
+    publication_identifier INTEGER,
+    taxid_interactor_A INTEGER,
+    taxid_interactor_B INTEGER,
+    interaction_identifier VARCHAR(30),
+    confidence_value FLOAT
+    )INHERITS (MASTER);
 
-   CREATE TABLE SEARCH (
-   id_researcher INTEGER,
-   uniprotkbid_A VARCHAR(10),
-   FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher));
+    CREATE TABLE SEARCH (
+    id_researcher INTEGER,
+    uniprotkbid_A VARCHAR(10),
+    FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher));
 
-   CREATE TABLE MASTER (
-   gene_symbol_A VARCHAR(30),
-   gene_symbol_B VARCHAR(30),
-   uniprotkbid_A VARCHAR(50) PRIMARY KEY,
-   uniprotkbid_B VARCHAR(50));
+    CREATE TABLE MASTER (
+    gene_symbol_A VARCHAR(30),
+    gene_symbol_B VARCHAR(30),
+    uniprotkbid_A VARCHAR(50) PRIMARY KEY,
+    uniprotkbid_B VARCHAR(50));
 
-   CREATE TABLE MINT (
-   mintid_A SERIAL PRIMARY KEY,
-   interaction_detection_method VARCHAR(10),
-   publication_first_author VARCHAR(30),
-   publication_year INTEGER,
-   taxid_interactor_A INTEGER,
-   taxid_interactor_B INTEGER,
-   intact_miscore FLOAT
-   )INHERITS (MASTER);
+    CREATE TABLE MINT (
+    mintid_A SERIAL PRIMARY KEY,
+    interaction_detection_method VARCHAR(10),
+    publication_first_author VARCHAR(30),
+    publication_year INTEGER,
+    taxid_interactor_A INTEGER,
+    taxid_interactor_B INTEGER,
+    intact_miscore FLOAT
+    )INHERITS (MASTER);
 
-   CREATE TABLE BIOGRID (
-   biogridid_A INTEGER PRIMARY KEY,
-   biogridid_B INTEGER,
-   entrezgeneid_A INTEGER,
-   entrezgeneid_B INTEGER,
-   interaction_detection_method VARCHAR(30),
-   publication_first_author VARCHAR(30),
-   publication_year INTEGER,
-   publication_identifier INTEGER,
-   taxid_interactor_A INTEGER,
-   taxid_interactor_B INTEGER,
-   interaction_identifier INTEGER
-   )INHERITS (MASTER);
-
+    CREATE TABLE BIOGRID (
+    biogridid_A INTEGER PRIMARY KEY,
+    biogridid_B INTEGER,
+    entrezgeneid_A INTEGER,
+    entrezgeneid_B INTEGER,
+    interaction_detection_method VARCHAR(30),
+    publication_first_author VARCHAR(30),
+    publication_year INTEGER,
+    publication_identifier INTEGER,
+    taxid_interactor_A INTEGER,
+    taxid_interactor_B INTEGER,
+    interaction_identifier INTEGER
+    )INHERITS (MASTER);
 
 
     CREATE TABLE HPRD (
