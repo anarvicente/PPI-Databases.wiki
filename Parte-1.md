@@ -211,4 +211,4 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (todas)
 
-
+![BIOGRID](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-BIOGRID.png)
