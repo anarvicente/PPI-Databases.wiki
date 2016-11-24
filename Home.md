@@ -22,9 +22,9 @@ Trabalho desenvolvido na disciplina de BD
 9.4 [Consultas que usam operadores like (Mínimo 3)]()<br>
 9.5 [Atualização e exclusão de dados (Mínimo 6)]()<br>
 9.6 [Consultas com junção e ordenação (Todas Junções)]()<br>
-9.7 [Consultas com GROUP BY (Mínimo 5)]()
-9.8 [Consultas com LEFT e RIGHT JOIN (Mínimo 4)]()
-9.9 [Consultas com SELF JOIN e VIEW (Todas Possíveis)]()
-9.10 [Subconsultas (Mínimo 3)]()
-10. [Atualização da documentação dos slides para apresentação final(Mínimo 6 e Máximo 10)]()
-11. [Dificuldades encontradas pelo grupo]()
+9.7 [Consultas com GROUP BY (Mínimo 5)]()<br>
+9.8 [Consultas com LEFT e RIGHT JOIN (Mínimo 4)]()<br>
+9.9 [Consultas com SELF JOIN e VIEW (Todas Possíveis)]()<br>
+9.10 [Subconsultas (Mínimo 3)]()<br>
+10. [Atualização da documentação dos slides para apresentação final(Mínimo 6 e Máximo 10)]()<br>
+11. [Dificuldades encontradas pelo grupo]()<br>
