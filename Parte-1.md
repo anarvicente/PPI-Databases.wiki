@@ -30,7 +30,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 # **Modelo Conceitual**
 
     Notação Entidade Relacionamento
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/conceitual.jpg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/conceitual_final.jpg)
 
     Notação UML (Caso esteja fazendo a disciplina de análise)
 
@@ -56,7 +56,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
     
     CONTACT: Tabela que contém os dados de contato do pesquisador.
         contactid: campo que armazena o identificador do contato.
-        descrição: campo que armazena a informação do contato.
+        description: campo que armazena a informação do contato.
 
     TYPE: Tabela que contém o mapeamento dos tipos de contato.
         typeid: campo que armazena o identificador do tipo de contato.
@@ -71,6 +71,8 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
     HPRD: Tabela que contém as informações da base de dados do HPRD.
         hprd_id_A: código identificador do gene na base de dados do HPRD para o interactor A.
         hprd_id_B: código identificador do gene na base de dados do HPRD para o interactor B.
+        protein_accession_A: identifica o registro de sequência da proteína A.
+        protein_accession_B: identifica o registro de sequência da proteína B.
 
     
     BIOGRID: Tabela que contém as informações da base de dados do BioGrid.
@@ -81,6 +83,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.
         publication_1st_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
         publication_identifiers: código no pubmed da publicação citada acima.
+        publication_year: campo que informa o ano de publicação do estudo 
         interaction_type: campo que armazena o nome do tipo da interação realizada.
         taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
         taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
@@ -88,25 +91,20 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
     INTACT: Tabela que contém as informações da base de dados do IntAct.
         intact_id_A: código identificador do gene na base de dados do IntAct para o interactor A.
-        intact_id_B: código identificador do gene na base de dados do IntAct para o interactor B.
         taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
         taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
         publication_1st_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
-        publication_identifiers: código no pubmed da publicação citada acima.
-        source_database: fonte de onde os dados foram retirados.
+        publication_identifier: código no pubmed da publicação citada acima.
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.
-        confidence_values: valores exclusivos da base relacionadas ao mi-score.
+        interaction_identifier: identificador do tipo de interação.
+   
 
     MINT: Tabela que contém as informações da base de dados do MINT.
-        mint_id_A: código identificador do gene na base de dados do MINT para o interactor A (idenficador não oficial - gerado pelos desenvolvedores )
-        mint_id_B: código identificador do gene na base de dados do MINT para o interactor B (idenficador não oficial - gerado pelos desenvolvedores )
+        mint_id_A: código identificador do gene na base de dados do MINT para o interactor A (identificador não oficial - gerado pelos desenvolvedores )
         taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
         taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
-        interaction_type: campo que armazena o nome do tipo da interação realizada.
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.  
-        interaction_identifier: código identificador do tipo de interação.
-        curation_deph: campo que armazena o nome do campo responsável pela curácia dos dados.      
-
+        intact_miscore: pontuação baseada na anotação de cada instância de interação binária.
 
 # **Modelo Lógico**
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/modelo_log_final.jpg)
