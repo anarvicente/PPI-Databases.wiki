@@ -17,3 +17,14 @@ Trabalho desenvolvido na disciplina de BD
 8.2 [Inclusão do script para criação de tabelas e inserção dos dados](https://github.com/annavicente/trab01/wiki/Parte-1#inclus%C3%A3o-do-script-para-cria%C3%A7%C3%A3o-de-tabela-e-inser%C3%A7%C3%A3o-dos-dados) <br>
 9. [Tabelas e principais consultas](https://github.com/annavicente/trab01/wiki/Parte-1#tabelas-e-principais-consultas) <br>
 9.1 [Consultas das tabelas com todos os dados inseridos (todas)](https://github.com/annavicente/trab01/wiki/Parte-1#consultas-das-tabelas-com-todos-os-dados-inseridos-todas) <br>
+9.2 [Consultas das tabelas com filtros WHERE (Mínimo 3)]()<br>
+9.3 [Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)]()<br>
+9.4 [Consultas que usam operadores like (Mínimo 3)]()<br>
+9.5 [Atualização e exclusão de dados (Mínimo 6)]()<br>
+9.6 [Consultas com junção e ordenação (Todas Junções)]()<br>
+9.7 [Consultas com GROUP BY (Mínimo 5)]()
+9.8 [Consultas com LEFT e RIGHT JOIN (Mínimo 4)]()
+9.9 [Consultas com SELF JOIN e VIEW (Todas Possíveis)]()
+9.10 [Subconsultas (Mínimo 3)]()
+10. [Atualização da documentação dos slides para apresentação final(Mínimo 6 e Máximo 10)]()
+11. [Dificuldades encontradas pelo grupo]()
