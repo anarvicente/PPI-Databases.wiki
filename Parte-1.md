@@ -242,6 +242,6 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 
 # **Dificuldades encontradas pelo grupo**
 
-(1) Informações difíceis de entender por conter termos e significados específicos de uma área na qual não pertencemos;
-(2) Informações fragmentadas e em outro idioma;
+(1) Informações difíceis de entender por conter termos e significados específicos de uma área na qual não pertencemos;<br>
+(2) Informações fragmentadas e em outro idioma;<br>
 (3) 
