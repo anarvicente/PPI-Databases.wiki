@@ -242,4 +242,4 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 
 # **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
 
-
+# **Dificuldades encontradas pelo grupo**
