@@ -221,11 +221,11 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-TYPE.png)
 
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
-
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-2-where.png)
 ### Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)
-
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-3-operadores-logicos.png)
 ### Consultas que usam operadores like (Mínimo 3)
-
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-4-operador-like.png)
 ### Atualização e exclusão de dados (Mínimo 6)
 
 ### Consultas com junção e ordenação (Todas junções)
