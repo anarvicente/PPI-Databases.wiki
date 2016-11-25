@@ -236,8 +236,6 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 
 ### Consultas com SELF JOIN e VIEW (Todas possíveis)
 
-### Consultas das tabelas com filtros WHERE (Mínimo 3)
-
 ### Subconsultas (Mínimo 3)
 
 # **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
