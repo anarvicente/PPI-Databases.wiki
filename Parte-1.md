@@ -207,7 +207,7 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 
 
 # **Tabelas e principais consultas**
-### Consultas das tabelas com todos os dados inseridos (todas)
+### Consultas das tabelas com todos os dados inseridos (Todas)
 
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-BIOGRID.png)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-HPRD.png)
@@ -219,3 +219,27 @@ O script pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/d
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-RESEARCHER_CONTACT.png)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-SEARCH.png)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-TYPE.png)
+
+### Consultas das tabelas com filtros WHERE (Mínimo 3)
+
+### Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)
+
+### Consultas que usam operadores like (Mínimo 3)
+
+### Atualização e exclusão de dados (Mínimo 6)
+
+### Consultas com junção e ordenação (Todas junções)
+
+### Consultas com GROUP BY (Mínimo 5)
+
+### Consultas com LEFT e RIGHT JOIN (Mínimo 4)
+
+### Consultas com SELF JOIN e VIEW (Todas possíveis)
+
+### Consultas das tabelas com filtros WHERE (Mínimo 3)
+
+### Subconsultas (Mínimo 3)
+
+# **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
+
+
