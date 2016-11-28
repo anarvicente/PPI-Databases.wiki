@@ -198,7 +198,22 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Insert aplicado nas tabelas do banco de dados**
 ### Detalhamento das informações
-    <JENNIFER>
+
+a) https://thebiogrid.org/download.php – documento BIOGRID-ALL – dados da base biogrid;<br>
+http://hprd.org/download – dados da base HPRD;<br>
+http://mint.bio.uniroma2.it/download.html – download all data – dados da base Mint<br>
+http://www.ebi.ac.uk/intact/downloads;jsessionid=5A7B2B983E059A00EDB68376C907CD66 opção intacti.zip – dados da base IntAct<br>
+
+b) código de expressões regulares [aqui](https://github.com/annavicente/trab01/tree/desenvolvimento/codigos).<br>
+
+c) Informações sobre as bases:<br>
+		http://mint.bio.uniroma2.it/ - base de dados Mint<br> 
+		http://www.ebi.ac.uk/intact/ - Base de dados IntAct<br>
+		http://hprd.org/ - Base de dados HPRD<br>
+		https://thebiogrid.org/ - Base de dados Biogrid<br>
+	
+	Sobre a integração das bases:<br>
+		uniprotkb - http://www.uniprot.org/<br> 
 
 ### Inclusão do script para criação de tabela e inserção dos dados
 
