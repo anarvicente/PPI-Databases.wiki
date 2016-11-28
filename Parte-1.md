@@ -212,8 +212,8 @@ c) Informações sobre as bases:<br>
 		http://hprd.org/ - Base de dados HPRD<br>
 		https://thebiogrid.org/ - Base de dados Biogrid<br>
 	
-	Sobre a integração das bases:<br>
-		uniprotkb - http://www.uniprot.org/<br> 
+Sobre a integração das bases:<br>
+uniprotkb - http://www.uniprot.org/<br> 
 
 ### Inclusão do script para criação de tabela e inserção dos dados
 
