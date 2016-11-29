@@ -262,7 +262,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 ### Subconsultas (Mínimo 3)
 
 # **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
-
+A apresentação pode ser encontrada [aqui](https://docs.google.com/presentation/d/11dxCGkd4yuUv0QEYa70foIImJjnR_ad-SBlTIXdIL9A/edit?usp=sharing).<br>
 # **Dificuldades encontradas pelo grupo**
 
 (1) Informações difíceis de entender por conter termos e significados específicos de uma área na qual não pertencemos;<br>
