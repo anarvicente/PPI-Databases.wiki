@@ -251,6 +251,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 ### Consultas com junção e ordenação (Todas junções)
 
 ### Consultas com GROUP BY (Mínimo 5)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/groupby.png)
 
 ### Consultas com LEFT e RIGHT JOIN (Mínimo 4)
 
