@@ -247,6 +247,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 ### Consultas que usam operadores like (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-4-operador-like.png)
 ### Atualização e exclusão de dados (Mínimo 6)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/updateedelete.png)
 
 ### Consultas com junção e ordenação (Todas junções)
 
