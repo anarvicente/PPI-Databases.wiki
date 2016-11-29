@@ -113,10 +113,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Modelo Físico**
 
-
-
-
- ﻿   CREATE TABLE MASTER(
+    CREATE TABLE MASTER(
     uniprotkb_B varchar(100),
     uniprotkb_A varchar(100),
     gene_symbol_A varchar(100),
