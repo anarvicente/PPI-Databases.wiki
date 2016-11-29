@@ -234,9 +234,10 @@ As transformações utilizando pentaho data integration para inserção de todos
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/hprd.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/mint.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/master.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisador.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/contact.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/contatopesquisador.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisa.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisador.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/tipo.jpeg)
 
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
