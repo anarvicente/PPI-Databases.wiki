@@ -250,7 +250,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/updateedelete.png)
 
 ### Consultas com junção e ordenação (Todas junções)
-
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/juncoes.png)
 ### Consultas com GROUP BY (Mínimo 5)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/groupby.png)
 
