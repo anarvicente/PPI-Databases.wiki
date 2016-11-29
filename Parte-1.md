@@ -237,6 +237,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/contatopesquisador.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisa.jpeg)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisador.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/tipo.jpeg)
 
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/where.png)
