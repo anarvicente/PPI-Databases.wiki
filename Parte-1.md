@@ -243,7 +243,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-2-where.png)
 ### Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-3-operadores-logicos.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/logicoearitmetico.png)
 ### Consultas que usam operadores like (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like.png)
 ### Atualização e exclusão de dados (Mínimo 6)
