@@ -258,6 +258,8 @@ As transformações utilizando pentaho data integration para inserção de todos
 
 ### Subconsultas (Mínimo 3)
 
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/subconsultas.png)
+
 # **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
 A apresentação pode ser encontrada [aqui](https://docs.google.com/presentation/d/11dxCGkd4yuUv0QEYa70foIImJjnR_ad-SBlTIXdIL9A/edit?usp=sharing).<br>
 # **Dificuldades encontradas pelo grupo**
