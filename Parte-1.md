@@ -115,6 +115,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 
 
+
  ﻿   CREATE TABLE MASTER(
     uniprotkb_B varchar(100),
     uniprotkb_A varchar(100),
@@ -197,8 +198,8 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
     cod_contact INTEGER,
     FOREIGN KEY(cod_contact) REFERENCES CONTACT (cod));
 
-    ALTER TABLE CONTACT ADD FOREIGN KEY(typeid) REFERENCES TYPE (typeid);
-    ALTER TABLE RESEARCHER_CONTACT ADD FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher);
+    ALTER TABLE CONTACT ADD FOREIGN KEY(cod_type) REFERENCES TYPE (cod);
+    ALTER TABLE RESEARCHER_CONTACT ADD FOREIGN KEY(cod_researcher) REFERENCES RESEACHER (cod);
 
 
 
