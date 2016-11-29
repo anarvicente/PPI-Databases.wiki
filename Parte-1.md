@@ -228,7 +228,6 @@ As transformações utilizando pentaho data integration para inserção de todos
 
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (Todas)
-
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-BIOGRID.png)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-HPRD.png)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-INTACT.png)
@@ -241,16 +240,20 @@ As transformações utilizando pentaho data integration para inserção de todos
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-TYPE.png)
 
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-2-where.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/where.png)
+
 ### Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/logicoearitmetico.png)
+
 ### Consultas que usam operadores like (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like.png)
+
 ### Atualização e exclusão de dados (Mínimo 6)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/updateedelete.png)
 
 ### Consultas com junção e ordenação (Todas junções)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/juncoes.png)
+
 ### Consultas com GROUP BY (Mínimo 5)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/groupby.png)
 
@@ -259,7 +262,6 @@ As transformações utilizando pentaho data integration para inserção de todos
 ### Consultas com SELF JOIN e VIEW (Todas possíveis)
 
 ### Subconsultas (Mínimo 3)
-
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/subconsultas.png)
 
 # **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
@@ -270,4 +272,3 @@ A apresentação pode ser encontrada [aqui](https://docs.google.com/presentation
 (2) Informações fragmentadas e em outro idioma;<br>
 (3) Dificuldade em projetar o modelo conceitual; <br>
 (4) Aprender expressões regulares;<br>
-(5)
