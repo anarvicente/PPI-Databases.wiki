@@ -33,6 +33,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/conceitual_final.jpg)
 
     Notação UML (Caso esteja fazendo a disciplina de análise)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/2016-11-29.png)
 
 ###Validação do Modelo Conceitual
     [Grupo01]: Brendon
