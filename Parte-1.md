@@ -229,7 +229,14 @@ As transformações utilizando pentaho data integration para inserção de todos
 
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (Todas)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/9-1-HPRD.png)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/intact.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/hprd.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/mint.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/master.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/contatopesquisador.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisa.jpeg)
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisador.jpeg)
 
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/where.png)
