@@ -10,15 +10,15 @@ Ana Rúbia & Jennifer
   
    Do HPRD deseja-se saber: o identificador do próprio  HPRD, da base de dados do  entrezgene, do  OMIM e do swissprot - que usa o uniprotkb - e o nome principal dos genes.
 
-   Do BioGrid deseja-se saber: o identificador do próprio BioGrid, da base de dados do  entrezgene e a correspondência desse identificador na base de dados uniprotkb; a espécie da qual foi retirada o gene (taxonomia), a fonte de dados, o tipo de interação aplicada aos genes, o método de detecção da interação, os identificadores das interações, o primeiro autor a publicar algo relacionado àquela interação e o identificador da publicação.
+   Do BioGrid deseja-se saber: o identificador do próprio BioGrid e a correspondência desse identificador na base de dados uniprotkb; o tipo de interação aplicada aos genes, o método de detecção da interação, os identificadores das interações, o primeiro autor a publicar algo relacionado àquela interação, o ano da publicação e o identificador da publicação.
 
-Do MINT deseja-se saber: o identificador na base de dados uniprotkb, o tipo de interação aplicada aos genes,o identificador da interação, o método de detecção da interação, a espécie da qual foi retirada o gene (taxonomia) e o departamento que fez a curácia dos dados nesse banco.
+Do MINT deseja-se saber: o identificador na base de dados uniprotkb, o tipo de interação aplicada aos genes,o identificador da interação, o método de detecção da interação, o primeiro autor a publicar algo relacionado àquela interação, o ano da publicação e o identificador da publicação.
 
-Da base de dados do IntAct, deseja-se saber: o identificador do próprio IntAct, e a correspondência desse identificador na base de dados uniprotkb, a fonte de dados, o método de detecção da interação, os valores confidenciais de mi-score dessa base, o  primeiro autor a publicar algo relacionado àquela interação e o identificador da publicação.
+Da base de dados do IntAct, deseja-se saber: o identificador na base de dados uniprotkb, o método de detecção da interação,o tipo de interação aplicada aos genes,o identificador da interação, o primeiro autor a publicar algo relacionado àquela interação, o ano da publicação e o identificador da publicação.
 
 Das tabelas é desejável que o usuário possa fazer o download  completo e que ele também possa escolher os atributos que desejar, além de poder apenas consultar por um dado identificador no próprio sistema, sem necessidade de download.
 
-Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar a tabela, qual área de estudo ele pertence, qual região ele reside. Da região deseja-se saber: país e o estado.
+Do usuário deseja-se saber: o motivo do download ou seja, para que ele vai usar a tabela, qual instituição ele pertence, qual região ele reside. Da região deseja-se saber: país e o estado.
 
  
 
@@ -42,6 +42,7 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
     a) Usamos o esquema de herança suportada pelo postgres.
     b) Optamos por todos os campos serem simples, pois não havia a necessidade de existirem outros tipos.
+    c) Utilizamos códigos para identificar cada interação das bases.
 
 ###Descrição dos Dados
 
@@ -52,15 +53,18 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
         state: campo que armazena o estado de onde o pesquisador está acessando a base.
         institution: instituição na qual pertence o pesquisador.
         email: campo que armazena o endereço eletrônico do pesquisador.
-        id_reasearcher: campo que armazena o identificador do pesquisador.
+        cod_researcher: campo que armazena o identificador do pesquisador.
+
     
     CONTACT: Tabela que contém os dados de contato do pesquisador.
-        contactid: campo que armazena o identificador do contato.
+        cod_contact: campo que armazena o identificador do contato.
         description: campo que armazena a informação do contato.
 
+
     TYPE: Tabela que contém o mapeamento dos tipos de contato.
-        typeid: campo que armazena o identificador do tipo de contato.
+        cod_type: campo que armazena o identificador do tipo de contato.
         descrição: campo que armazena o nome do tipo de contato.
+
 
     MASTER: Tabela que contém os atributos em comum entre todas as entidades.
         uniprotkb_A: código identificador do gene na base de dados do uniprotkb para o interactor A.
@@ -68,43 +72,40 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
         gene_symbol_A: nome do gene do interactor A.
         gene_symbol_B: nome do gene do interactor B.
 
+
     HPRD: Tabela que contém as informações da base de dados do HPRD.
-        hprd_id_A: código identificador do gene na base de dados do HPRD para o interactor A.
-        hprd_id_B: código identificador do gene na base de dados do HPRD para o interactor B.
+        cod: código identificador da interação entre os genes na base de dados HPRD.
+        hprd_A: código identificador do gene na base de dados do HPRD para o interactor A.
+        hprd_B: código identificador do gene na base de dados do HPRD para o interactor B.
         protein_accession_A: identifica o registro de sequência da proteína A.
         protein_accession_B: identifica o registro de sequência da proteína B.
 
     
     BIOGRID: Tabela que contém as informações da base de dados do BioGrid.
-        biogrid_id_A: código identificador do gene na base de dados do BioGrid para o interactor A.
-        biogrid_id_B: código identificador do gene na base de dados do BioGrid para o interactor B.
-        entrezgene_A: código identificador do gene na base de dados do Entrez Gene para o interactor A.
-        entrezgene_B: código identificador do gene na base de dados do Entrez Gene para o interactor B.
+        biogrid_A: código identificador do gene na base de dados do BioGrid para o interactor A.
+        biogrid_B: código identificador do gene na base de dados do BioGrid para o interactor B.
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.
-        publication_1st_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
-        publication_identifiers: código no pubmed da publicação citada acima.
+        publication_first_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
+        publication_identifier: código no pubmed da publicação citada acima.
         publication_year: campo que informa o ano de publicação do estudo 
         interaction_type: campo que armazena o nome do tipo da interação realizada.
-        taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
-        taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
-        source_database: fonte de onde os dados foram retirados.
+
 
     INTACT: Tabela que contém as informações da base de dados do IntAct.
-        intact_id_A: código identificador do gene na base de dados do IntAct para o interactor A.
-        taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
-        taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
-        publication_1st_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
+        cod: código identificador da interação entre os genes na base de dados intAct.
+        publication_first_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
         publication_identifier: código no pubmed da publicação citada acima.
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.
         interaction_identifier: identificador do tipo de interação.
    
 
     MINT: Tabela que contém as informações da base de dados do MINT.
-        mint_id_A: código identificador do gene na base de dados do MINT para o interactor A (identificador não oficial - gerado pelos desenvolvedores )
-        taxid_interactor_A: código da espécie na qual foi retirado o gene A e feita a interação.
-        taxid_interactor_B: código da espécie na qual foi retirado o gene B e feita a interação.
+        cod: código identificador da interação entre os genes na base de dados MINT.
         interaction_detection_method: campo que armazena o nome do método de detecção da interação.  
-        intact_miscore: pontuação baseada na anotação de cada instância de interação binária.
+        publication_first_author: campo que armazena o nome do autor que fez a primeira publicação relacionada à uma dada interação.
+        publication_identifier: código no pubmed da publicação citada acima.
+        interaction_identifier: identificador do tipo de interação.
+       
 
 # **Modelo Lógico**
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/modelos/modelo_log_final.jpg)
@@ -112,84 +113,87 @@ As demais telas podem ser visualizadas [aqui](https://github.com/annavicente/tra
 
 # **Modelo Físico**
 
-    CREATE TABLE CONTACT (
-    contactid SERIAL PRIMARY KEY,
-    typeid INTEGER,
-    description VARCHAR(200));
+ ﻿   CREATE TABLE MASTER(
+    uniprotkb_B varchar(100),
+    uniprotkb_A varchar(100),
+    gene_symbol_A varchar(100),
+    gene_symbol_B varchar(100),
+    PRIMARY KEY (uniprotkb_A)
+    );
 
-    CREATE TABLE RESEARCHER_CONTACT (
-    id_researcher INTEGER,
-    contactid INTEGER,
-    FOREIGN KEY(contactid) REFERENCES CONTACT (contactid));
+    CREATE TABLE HPRD (
+    HPRD_A INT,
+    protein_accession_A VARCHAR(100),
+    HPRD_B INT,
+    protein_accession_B VARCHAR(100),
+    cod SERIAL,
+    PRIMARY KEY(cod)
+    ) INHERITS (MASTER);
 
-    CREATE TABLE TYPE (
-    typeid SERIAL PRIMARY KEY,
-    description VARCHAR(200));
+    CREATE TABLE BioGrid(
+    biogrid_A INT,
+    biogrid_B INT,
+    interaction_detection_method VARCHAR(50),
+    publication_first_author VARCHAR(100),
+    publication_year INT,
+    interaction_type VARCHAR(50),
+    publication_identifier INT,	
+    interaction_identifier INT,
+    cod SERIAL,
+    PRIMARY KEY (cod)
+    )INHERITS (MASTER);
+
+    CREATE TABLE MINT(
+    interaction_detection_method VARCHAR(50),
+    publication_first_author VARCHAR(100),
+    publication_year INT,
+    interaction_type VARCHAR(50),
+    publication_identifier INT,
+    interaction_identifier VARCHAR(50),
+    cod SERIAL,
+    PRIMARY KEY (cod)
+    )INHERITS (MASTER);
+
+    CREATE TABLE INTACT(
+    interaction_detection_method VARCHAR(50),
+    publication_first_author VARCHAR(100),
+    publication_year INT,
+    interaction_type VARCHAR(50),
+    publication_identifier INT,
+    interaction_identifier VARCHAR(50),
+    cod SERIAL,
+    PRIMARY KEY(cod)
+    )INHERITS (MASTER);
 
     CREATE TABLE RESEARCHER (
-    id_researcher SERIAL PRIMARY KEY,
+    cod INT,
     name VARCHAR(200),
     purpose VARCHAR(200),
     country VARCHAR(100),
     institution VARCHAR(200),
     state VARCHAR(100),
-    email VARCHAR(200));
+    email VARCHAR(200),
+    PRIMARY KEY(cod));
 
-    CREATE TABLE INTACT (
-    intactid_A SERIAL PRIMARY KEY,
-    interaction_detection_method VARCHAR(30),
-    publication_first_author VARCHAR(30),
-    publication_year INTEGER,
-    publication_identifier INTEGER,
-    taxid_interactor_A INTEGER,
-    taxid_interactor_B INTEGER,
-    interaction_identifier VARCHAR(30),
-    confidence_value FLOAT
-    )INHERITS (MASTER);
+    CREATE TABLE TYPE (
+    cod INT PRIMARY KEY,
+    description VARCHAR(200));
+
+    CREATE TABLE CONTACT (
+    cod INT PRIMARY KEY,
+    cod_type INTEGER,
+    description VARCHAR(200));
 
     CREATE TABLE SEARCH (
-    id_researcher INTEGER,
-    uniprotkbid_A VARCHAR(10),
-    FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher));
-
-    CREATE TABLE MASTER (
-    gene_symbol_A VARCHAR(30),
-    gene_symbol_B VARCHAR(30),
-    uniprotkbid_A VARCHAR(50) PRIMARY KEY,
-    uniprotkbid_B VARCHAR(50));
-
-    CREATE TABLE MINT (
-    mintid_A SERIAL PRIMARY KEY,
-    interaction_detection_method VARCHAR(10),
-    publication_first_author VARCHAR(30),
-    publication_year INTEGER,
-    taxid_interactor_A INTEGER,
-    taxid_interactor_B INTEGER,
-    intact_miscore FLOAT
-    )INHERITS (MASTER);
-
-    CREATE TABLE BIOGRID (
-    biogridid_A INTEGER PRIMARY KEY,
-    biogridid_B INTEGER,
-    entrezgeneid_A INTEGER,
-    entrezgeneid_B INTEGER,
-    interaction_detection_method VARCHAR(30),
-    publication_first_author VARCHAR(30),
-    publication_year INTEGER,
-    publication_identifier INTEGER,
-    taxid_interactor_A INTEGER,
-    taxid_interactor_B INTEGER,
-    interaction_identifier INTEGER
-    )INHERITS (MASTER);
+    cod_researcher INTEGER,
+    uniprotkb_a VARCHAR(10),
+    FOREIGN KEY(cod_researcher) REFERENCES RESEARCHER (cod));
 
 
-    CREATE TABLE HPRD (
-    HPRDid_A INT,
-    protein_accession_A VARCHAR(100),
-    HPRDid_B INT,
-    protein_accession_B VARCHAR(100),
-    PRIMARY KEY (HPRDid_A)
-    ) INHERITS (MASTER);
+    CREATE TABLE RESEARCHER_CONTACT (
+    cod_researcher INTEGER,
+    cod_contact INTEGER,
+    FOREIGN KEY(cod_contact) REFERENCES CONTACT (cod));
 
     ALTER TABLE CONTACT ADD FOREIGN KEY(typeid) REFERENCES TYPE (typeid);
     ALTER TABLE RESEARCHER_CONTACT ADD FOREIGN KEY(id_researcher) REFERENCES RESEACHER (id_researcher);
