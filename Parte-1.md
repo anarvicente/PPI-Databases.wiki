@@ -228,16 +228,9 @@ As transformações utilizando pentaho data integration para inserção de todos
 
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (Todas)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/intact.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/hprd.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/mint.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/master.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisador.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/contact.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/contatopesquisador.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/pesquisa.jpeg)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/tipo.jpeg)
+`SELECT * FROM biogrid;`
+![Alt text](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-select.png) <br><br>
+As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-das-tabelas-com-todos-os-dados-inseridos-todas).
 
 ### Consultas das tabelas com filtros WHERE (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/where.png)
