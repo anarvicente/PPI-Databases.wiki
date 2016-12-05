@@ -228,7 +228,7 @@ As transformações utilizando pentaho data integration para inserção de todos
 
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (Todas)
-`SELECT * FROM biogrid;`
+    SELECT * FROM biogrid;
 ![Alt text](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-select.png) <br><br>
 As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-das-tabelas-com-todos-os-dados-inseridos-todas).
 
