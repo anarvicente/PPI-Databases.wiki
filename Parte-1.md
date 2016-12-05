@@ -229,12 +229,14 @@ As transformações utilizando pentaho data integration para inserção de todos
 # **Tabelas e principais consultas**
 ### Consultas das tabelas com todos os dados inseridos (Todas)
     SELECT * FROM biogrid;
-![Alt text](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-select.png) <br><br>
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-select.png)
 As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-das-tabelas-com-todos-os-dados-inseridos-todas).
 
-### Consultas das tabelas com filtros WHERE (Mínimo 3)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/where.png)
 
+### Consultas das tabelas com filtros WHERE (Mínimo 3)
+    SELECT gene_symbol_a, gene_symbol_b FROM biogrid WHERE gene_symbol_a = 'MAP2K4';
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-where.png)
+<br>As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-das-tabelas-com-filtros-where-mínimo-3-).
 ### Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/logicoearitmetico.png)
 
@@ -258,7 +260,7 @@ As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/subconsultas.png)
 
 
-O código sql das consultas pode ser obtido [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/consultas.sql).
+Todos os códigos sql das consultas pode ser obtido [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/consultas.sql).
 
 # **Atualização da documentação dos slides para apresentação final (Mínimo 6 e Máximo 10)**
 A apresentação pode ser encontrada [aqui](https://docs.google.com/presentation/d/11dxCGkd4yuUv0QEYa70foIImJjnR_ad-SBlTIXdIL9A/edit?usp=sharing).<br>
