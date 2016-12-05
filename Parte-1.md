@@ -240,7 +240,7 @@ As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/
 ### Consultas que usam operadores lógicos, aritméticos e campos renomeados (Mínimo 2)
     SELECT gene_symbol_a AS "gene A", gene_symbol_b AS "gene B" FROM biogrid WHERE gene_symbol_a LIKE'A%' AND gene_symbol_b LIKE'A%';
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like-biogrid.png)
-As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-que-usam-operadores-lógicos-aritméticos-e-campos-renomeados-mínimo-2).
+<br>As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-que-usam-operadores-lógicos-aritméticos-e-campos-renomeados-mínimo-2).
 
 ### Consultas que usam operadores like (Mínimo 3)
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like.png)
