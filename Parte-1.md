@@ -135,8 +135,8 @@ uniprotkb - http://www.uniprot.org/<br>
 ### Inclusão do script para criação de tabela e inserção dos dados
 
 O script utilizando samples pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/script.sql). <br>
-As transformações utilizando pentaho data integration para inserção dos dados reais podem ser encontradas [aqui](https://github.com/annavicente/trab01/tree/desenvolvimento/popular-banco).<br>
-O backup do banco pode ser encontrado [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sppi.backup).
+As transformações utilizando pentaho data integration para inserção dos dados reais podem ser encontradas [aqui](https://github.com/annavicente/trab01/tree/desenvolvimento/transformacoes-pentaho).<br>
+O backup do banco pode ser encontrado [aqui](https://github.com/annavicente/trab01/tree/desenvolvimento/sql/backup).
 
 
 
