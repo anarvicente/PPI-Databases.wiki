@@ -243,23 +243,44 @@ As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/
 <br>As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-que-usam-operadores-lógicos-aritméticos-e-campos-renomeados-mínimo-2).
 
 ### Consultas que usam operadores like (Mínimo 3)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like.png)
+    SELECT gene_symbol_a, gene_symbol_b FROM biogrid WHERE gene_symbol_a LIKE'A%';
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like-biogrid.png)
+As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-que-usam-operadores-like-mínimo-3).
 
 ### Atualização e exclusão de dados (Mínimo 6)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/updateedelete.png)
+    UPDATE biogrid SET gene_symbol_a = 'Breast Cancer' WHERE gene_symbol_a = 'BRCA1';
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-update.png)
+As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#atualização-e-exclusão-de-dados-mínimo-6).
 
 ### Consultas com junção e ordenação (Todas junções)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/juncoes.png)
+    SELECT master.gene_symbol_a AS mA, master.gene_symbol_b AS mB,
+    mint.gene_symbol_a AS miA, mint.gene_symbol_b AS miB, intact.gene_symbol_a AS
+    intA, intact.gene_symbol_b AS intB, biogrid.gene_symbol_a AS bioA, biogrid.gene_symbol_b AS bioB,
+    hprd.gene_symbol_a AS hA, hprd.gene_symbol_b AS hB 
+    FROM master
+    LEFT JOIN mint ON(master.uniprotkb_a = mint.uniprotkb_a)
+    LEFT JOIN biogrid ON(master.uniprotkb_a = biogrid.uniprotkb_a)
+    LEFT JOIN HPRD ON(master.uniprotkb_a = HPRD.uniprotkb_a)
+    LEFT JOIN intact ON(master.uniprotkb_a = intact.uniprotkb_a)
+    ORDER BY master.gene_symbol_a LIMIT 10;
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/all-join.png)
+As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-com-junção-e-ordenação-todas-junções).
 
 ### Consultas com GROUP BY (Mínimo 5)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/groupby.png)
+    SELECT gene_symbol_a,COUNT(gene_symbol_b) AS qtd FROM biogrid
+    GROUP BY gene_symbol_a;
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/groupby-biogrid.png)
+As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-com-group-by-mínimo-5).
 
 ### Consultas com LEFT e RIGHT JOIN (Mínimo 4)
 
 ### Consultas com SELF JOIN e VIEW (Todas possíveis)
 
 ### Subconsultas (Mínimo 3)
-![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/subconsultas.png)
+    SELECT publication_first_author, publication_year FROM biogrid
+    WHERE publication_year IN (SELECT publication_year FROM biogrid WHERE publication_year>1900 AND publication_year<2002) LIMIT 100;
+![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-sub.png)
+As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#subconsultas-mínimo-3).
 
 
 Todos os códigos sql das consultas pode ser obtido [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/consultas.sql).
