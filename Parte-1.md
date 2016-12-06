@@ -245,7 +245,7 @@ As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/
 ### Consultas que usam operadores like (Mínimo 3)
     SELECT gene_symbol_a, gene_symbol_b FROM biogrid WHERE gene_symbol_a LIKE'A%';
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/like-biogrid.png)
-As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-que-usam-operadores-like-mínimo-3).
+<br>As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-que-usam-operadores-like-mínimo-3).
 
 ### Atualização e exclusão de dados (Mínimo 6)
     UPDATE biogrid SET gene_symbol_a = 'Breast Cancer' WHERE gene_symbol_a = 'BRCA1';
@@ -270,7 +270,7 @@ As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/
     SELECT gene_symbol_a,COUNT(gene_symbol_b) AS qtd FROM biogrid
     GROUP BY gene_symbol_a;
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/groupby-biogrid.png)
-As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-com-group-by-mínimo-5).
+<br>As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#consultas-com-group-by-mínimo-5).
 
 ### Consultas com LEFT e RIGHT JOIN (Mínimo 4)
 
@@ -280,7 +280,7 @@ As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/
     SELECT publication_first_author, publication_year FROM biogrid
     WHERE publication_year IN (SELECT publication_year FROM biogrid WHERE publication_year>1900 AND publication_year<2002) LIMIT 100;
 ![](https://github.com/annavicente/trab01/blob/desenvolvimento/Imagens/consultas/biogrid-sub.png)
-As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#subconsultas-mínimo-3).
+<br>As demais consultas podem ser encontradas [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/consultas.md#subconsultas-mínimo-3).
 
 
 Todos os códigos sql das consultas pode ser obtido [aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/consultas.sql).
