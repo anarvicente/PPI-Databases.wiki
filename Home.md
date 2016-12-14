@@ -28,6 +28,4 @@ Trabalho desenvolvido na disciplina de BD
 9.10 [Subconsultas (Mínimo 3)](https://github.com/annavicente/trab01/wiki/Parte-1#subconsultas-m%C3%ADnimo-3)<br>
 10. [Atualização da documentação dos slides para apresentação final(Mínimo 6 e Máximo 10)](https://github.com/annavicente/trab01/wiki/Parte-1#atualiza%C3%A7%C3%A3o-da-documenta%C3%A7%C3%A3o-dos-slides-para-apresenta%C3%A7%C3%A3o-final-m%C3%ADnimo-6-e-m%C3%A1ximo-10)<br>
 11. [Dificuldades encontradas pelo grupo](https://github.com/annavicente/trab01/wiki/Parte-1#dificuldades-encontradas-pelo-grupo)<br>
-12. [extração de dados de rede social](https://github.com/annavicente/trab01/blob/desenvolvimento/codigos/twitter.py)<br>
-12.2 [backup do banco atualizado](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/backup/sppi-twitter.backup)<br>
-12.3 [Slides de apresentação](https://docs.google.com/presentation/d/1yqgmnTz8Uu9-5FJRMmTtU86IwvzP3BB1EhFTBbPaMuY/edit?ts=585076ff#slide=id.p)
+12. [extração de dados de rede social]
