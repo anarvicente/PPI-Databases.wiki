@@ -207,3 +207,8 @@ A apresentação pode ser encontrada [aqui](https://docs.google.com/presentation
 (2) Informações fragmentadas e em outro idioma;<br>
 (3) Dificuldade em projetar o modelo conceitual; <br>
 (4) Aprender expressões regulares;<br>
+
+# **Extração de dados de redes sociais**
+O link da apresentação pode ser encontrado [aqui](https://www.google.com.br/?gws_rd=ssl). <br>
+O código utilizado se encontra [aqui](https://www.google.com.br/?gws_rd=ssl). <br>
+O backup do banco com a nova tabela está [aqui](https://www.google.com.br/?gws_rd=ssl). <br>
