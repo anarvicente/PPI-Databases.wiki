@@ -209,6 +209,6 @@ A apresentação pode ser encontrada [aqui](https://docs.google.com/presentation
 (4) Aprender expressões regulares;<br>
 
 # **Extração de dados de redes sociais**
-O link da apresentação pode ser encontrado [aqui](https://www.google.com.br/?gws_rd=ssl). <br>
-O código utilizado se encontra [aqui](https://www.google.com.br/?gws_rd=ssl). <br>
-O backup do banco com a nova tabela está [aqui](https://www.google.com.br/?gws_rd=ssl). <br>
+O link da apresentação pode ser encontrado[aqui](https://docs.google.com/presentation/d/1yqgmnTz8Uu9-5FJRMmTtU86IwvzP3BB1EhFTBbPaMuY/edit?ts=585076ff#slide=id.p)<br>
+O código utilizado[aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/codigos/twitter.py) <br>
+O backup do banco com a nova tabela[aqui](https://github.com/annavicente/trab01/blob/desenvolvimento/sql/backup/sppi-twitter.backup)<br>
