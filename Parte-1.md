@@ -1,5 +1,5 @@
 # **Componentes**
-Ana Rúbia: anarubiarvicente@gmail.com
+Ana Rúbia: anarubiarvicente@gmail.com<br>
 Jennifer: jennifergamaral@gmail.com
 
 # **Introdução e Motivação**
